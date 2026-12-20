@@ -11,7 +11,7 @@ fills up, and the first player unable to move loses.
 
 ## Prerequisites
 
-- JDK 21 (the Gradle wrapper downloads Gradle itself)
+- JDK 25 (the Gradle wrapper downloads Gradle itself)
 - Node.js 20.19+ or 22.12+
 
 ## Running locally
